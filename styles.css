@@ -346,3 +346,50 @@ main > section:has(> img[alt="Acts 2:42"]) > img {
   border-radius: 0;
   box-shadow: none;
 }
+
+
+/* Unified footer navigation across every page */
+.site-footer .footer-links,
+.site-footer .footer-legal-links{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:.65rem 1.4rem;
+  min-height:0;
+  margin:1.15rem auto;
+  padding:0;
+}
+.site-footer .footer-links a,
+.site-footer .footer-legal-links a{
+  display:inline-block;
+  margin:0;
+  padding:.25rem .1rem;
+  color:var(--primary);
+  font-size:.88rem;
+  line-height:1.6;
+  text-decoration:none;
+}
+.site-footer .footer-links a:hover,
+.site-footer .footer-legal-links a:hover{
+  color:var(--bronze);
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.site-footer .footer-description{
+  max-width:780px;
+  margin:0 auto 1.1rem;
+  color:var(--text-light);
+  line-height:1.8;
+}
+.site-footer .footer-scripture{
+  max-width:760px;
+  margin:1.4rem auto .45rem;
+  color:var(--text-light);
+  font-style:italic;
+}
+.site-footer .footer-copyright{margin:1rem auto 0;color:var(--text-light);font-size:.82rem}
+@media(max-width:600px){
+  .site-footer .footer-links,.site-footer .footer-legal-links{gap:.55rem .9rem}
+  .site-footer .footer-links a,.site-footer .footer-legal-links a{font-size:.8rem}
+}
